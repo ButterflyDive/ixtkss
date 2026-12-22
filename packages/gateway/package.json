@@ -74,7 +74,7 @@
     "cross-env": "^10",
     "eslint": "^8",
     "father": "4.6.45",
-    "husky": "^8",
+    "husky": "^9",
     "lint-staged": "^17",
     "prettier": "^3",
     "remark": "^14",

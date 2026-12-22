@@ -259,8 +259,8 @@ importers:
         specifier: 4.6.45
         version: 4.6.45(@babel/core@7.29.13(supports-color@9.4.0))(@types/node@20.5.1)(less-loader@12.3.3(less@4.9.1(supports-color@9.4.0))(webpack@5.104.1(esbuild@0.28.2)(uglify-js@3.19.3)))(less@4.9.1(supports-color@9.4.0))(postcss@8.5.34)(resolve-url-loader@5.0.0)(sass-loader@13.3.3(sass@1.54.0)(webpack@5.104.1(esbuild@0.28.2)(uglify-js@3.19.3)))(sass@1.54.0)(styled-components@6.7.0(react@19.2.3))(styled-jsx@5.1.7(@babel/core@7.29.13(supports-color@9.4.0))(react@19.2.3))(supports-color@9.4.0)(type-fest@4.41.0)(webpack@5.104.1(esbuild@0.28.2)(uglify-js@3.19.3))
       husky:
-        specifier: ^8
-        version: 8.0.3
+        specifier: ^9
+        version: 9.1.7
       lint-staged:
         specifier: ^17
         version: 17.7.0
@@ -5696,9 +5696,9 @@ packages:
     resolution: {integrity: sha512-AXcZb6vzzrFAUE61HnN4mpLqd/cSIwNQjtNWR0euPm6y0iqx3G4gOXaIDdtdDwZmhwe82LA6+zinmW4UBWVePQ==}
     engines: {node: '>=16.17.0'}
 
-  husky@8.0.3:
-    resolution: {integrity: sha512-+dQSyqPh4x1hlO1swXBiNb2HzTDN1I2IGLQx1GrBuiqFJfoMrnZWwVmatvSiO+Iz8fBUnf+lekwNo4c2LlXItg==}
-    engines: {node: '>=14'}
+  husky@9.1.7:
+    resolution: {integrity: sha512-5gs5ytaNjBrh5Ow3zrvdUUY+0VxIuWVL4i9irt6friV+BqdCfmV11CQTWMiBYWHbXhco+J1kHfTOUkePhCDvMA==}
+    engines: {node: '>=18'}
     hasBin: true
 
   iconv-lite@0.4.24:
@@ -16027,7 +16027,7 @@ snapshots:
 
   human-signals@5.0.0: {}
 
-  husky@8.0.3: {}
+  husky@9.1.7: {}
 
   iconv-lite@0.4.24:
     dependencies:
