@@ -295,8 +295,8 @@ importers:
         specifier: ^7.0.14
         version: 7.0.15
       openapi-jsonschema-parameters:
-        specifier: ^12.1.3
-        version: 12.1.3
+        specifier: ^13.0.1
+        version: 13.0.1
       openapi-types:
         specifier: ^12.1.3
         version: 12.1.3
@@ -7115,8 +7115,8 @@ packages:
     resolution: {integrity: sha512-XgFPPM+B28FtCCgSb9I+s9szOC1vZRSwgWsRUA5ylIxRTgKozqjOCrVOqGsYABPYK5qnfqClxZTFBa8PKt2v6Q==}
     engines: {node: '>=12'}
 
-  openapi-jsonschema-parameters@12.1.3:
-    resolution: {integrity: sha512-aHypKxWHwu2lVqfCIOCZeJA/2NTDiP63aPwuoIC+5ksLK5/IQZ3oKTz7GiaIegz5zFvpMDxDvLR2DMQQSkOAug==}
+  openapi-jsonschema-parameters@13.0.1:
+    resolution: {integrity: sha512-jx5T0YNgV+27bTQPqC6ybO/xDSsurWELbXLnuqeHLYUSOPjSOaini2vfkd5KQ1ohGtqi5Owzlrr2neu2DDObKg==}
 
   openapi-path-templating@2.2.1:
     resolution: {integrity: sha512-eN14VrDvl/YyGxxrkGOHkVkWEoPyhyeydOUrbvjoz8K5eIGgELASwN1eqFOJ2CTQMGCy2EntOK1KdtJ8ZMekcg==}
@@ -7128,6 +7128,9 @@ packages:
 
   openapi-types@12.1.3:
     resolution: {integrity: sha512-N4YtSYJqghVu4iek2ZUvcN/0aqH1kRDuNqzcycDxhOUpg7GdvLa2F3DgS6yBNhInhv2r/6I0Flkn7CqL8+nIcw==}
+
+  openapi-types@13.0.1:
+    resolution: {integrity: sha512-xqfomsiHao371drPjCEmx+nTxDzPBHIlBqt/06LoO6VeSpc+910Caot8QQO3zhlLgcl1o/ghVn+ACqB40rgoUQ==}
 
   optionator@0.9.4:
     resolution: {integrity: sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g==}
@@ -17686,9 +17689,9 @@ snapshots:
       is-wsl: 2.2.0
     optional: true
 
-  openapi-jsonschema-parameters@12.1.3:
+  openapi-jsonschema-parameters@13.0.1:
     dependencies:
-      openapi-types: 12.1.3
+      openapi-types: 13.0.1
 
   openapi-path-templating@2.2.1:
     dependencies:
@@ -17699,6 +17702,8 @@ snapshots:
       apg-lite: 1.0.5
 
   openapi-types@12.1.3: {}
+
+  openapi-types@13.0.1: {}
 
   optionator@0.9.4:
     dependencies:
